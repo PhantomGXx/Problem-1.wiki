@@ -1,6 +1,6 @@
 ___Welcome to the Problem-1 Github Wiki!___
 
-_Written by Alireza Saidi-Nejat (401104179)_
+_Written by ASN (401104179)_
 
 # The main class 'Building' and its Subclasses
 ## Introduction
