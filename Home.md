@@ -47,3 +47,7 @@ This class defines several instance methods that simulate activities that might 
 ### Conclusion
 This code example demonstrates how inheritance can be used to create subclasses that inherit attributes and methods from a parent class. By defining a parent class with common attributes and methods, we can create derived classes that add new attributes and methods while maintaining the properties of the parent class. In this case, the Building class is the base class that defines common attributes and methods used by buildings, and in our example, the Apartment class is a derived class that adds new attributes and methods specific to apartments.
 
+Class Diagram: 
+![ClassDiagramProblem1-Picture](https://user-images.githubusercontent.com/126481191/229209768-dbebab26-611a-4c9a-bb1d-726f87502821.png)
+
+
